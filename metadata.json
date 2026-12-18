@@ -1,0 +1,6 @@
+{
+  "name": "PureNews",
+  "description": "AdGuard DNS (DoH) 搭載の広告完全ブロック型スマートニュースリーダーアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
